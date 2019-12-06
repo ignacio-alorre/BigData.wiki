@@ -41,7 +41,7 @@ There are several differences between a data lake and a data warehouse. Data str
 | Complain           | Data is kept in its raw form. It is only transformed when it is ready to be used.                                                                                                                            | The chief complaint against data warehouses is the inability, or the problem faced when trying to make change in in them.                                                                    |
 | Key Benefits       | They integrate different types of data to come up with entirely new questions as these users not likely to use data warehouses because they may need to go beyond its capabilities.                          | Most users in an organization are operational. These type of users only care about reports and key performance metrics.                                                                      |
 
-**Data structure: raw vs. processed**
+<u>**Data structure: raw vs. processed**</u>
 
 Raw data is data that has not yet been processed for a purpose. Perhaps the greatest difference between data lakes and data warehouses is the varying structure of raw vs. processed data. Data lakes primarily store raw, unprocessed data, while data warehouses store processed and refined data.
 
@@ -49,7 +49,7 @@ Because of this, data lakes typically require much larger storage capacity than 
 
 Data warehouses, by storing only processed data, save on pricey storage space by not maintaining data that may never be used. Additionally, processed data can be easily understood by a larger audience.
 
-**Purpose: undetermined vs in-use**
+<u>**Purpose: undetermined vs in-use**</u>
 
 The purpose of individual data pieces in a data lake is not fixed. Raw data flows into a data lake, sometimes with a specific future use in mind and sometimes just to have on hand. This means that data lakes have less organization and less filtration of data than their counterpart.
 
