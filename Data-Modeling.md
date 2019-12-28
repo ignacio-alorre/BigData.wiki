@@ -10,7 +10,7 @@ A data model is a method by which we can organize and store data. It should help
 **Relational Database Systems and Data Warehouse**
 Data gets stored in tables, and relational theory is used to describe the relationship between data.
 
-**Modeling Methodology for OLTP and OLAP Systems**
+**Modeling Methodology for OLTP and OLAP Systems**<br>
 The main data operation in the OLTP system is random read/write. The OLTP system mainly employs entity-relationship models that meet 3NF to store data to solve data redundancy problems and inconsistency in transaction processing.
 
 The main data operation in the OLAP system is batch read/write. The OLAP system focuses on data integration and performance of one-off, complex big data queries, and processing instead of inconsistency in transaction processing. Therefore, the OLAP system needs to use different data modeling methods.
