@@ -92,8 +92,71 @@ In the case you need to use the data for complex analysis where you need to filt
 [TODO: Continue here, maybe segregating the technologies in types, ETL]
 
 
+### 4- Types of Data Models
+
+There are mainly three different types of data models:
+
+* **Conceptual**: This Data Model defines **WHAT** the system contains. This model is typically created by Business stakeholders and Data Architects. The purpose is to organize, scope and define business concepts and rules.
+
+* **Logical**: Defines **HOW** the system should be implemented regardless of the DBMS. This model is typically created by Data Architecs and Business Analysts. The purpose is to develop technical map of rules and data structures.
+
+* **Physical**: This Data Model describes **HOW** the system will be implemented using specific DBMS system. This model is typically created by DBA and developers. The purpose is actual implementation of the database.
+
+
+**<u>Conceptual Model</u>**
+
+The main aim of this model is to establish the entities, their attributes, and their relationships. In this Data modeling level, there is hardly any detail available of the actual Database structure. The 3 basic tenants of Data Model are:
+
+* **Entity**: A real-world thing
+* **Attribute**: Characteristics or properties of an entity
+* **Relationship**: Dependency or association between two entities
+
+For example:
+
+* Customer and Product are two entities. Customer number and name are attributes of the Customer entity
+* Product name and price are attributes of product entity
+* Sale is the relationship between the customer and product
+
+**<u>Characteristics of a conceptual data model</u>**
+
+* Offers Organisation-wide coverage of the business concepts.
+* This type of Data Models are designed and developed for a business audience.
+* The conceptual model is developed independently of hardware specifications like data storage capacity, location or software specifications like DBMS vendor and technology. The focus is to represent data as a user will see it in the "real world."
+
+Conceptual data models known as Domain models create a common vocabulary for all stakeholders by establishing basic concepts and scope.
+
+**<u>Logical Data Model</u>**
+
+Logical data models add further information to the conceptual model elements. It defines the structure of the data elements and set the relationships between them.
+
+The advantage of the Logical data model is to provide a foundation to form the base for the Physical model. However, the modeling structure remains generic.
+
+At this Data Modeling level, no primary or secondary key is defined. At this Data modeling level, you need to verify and adjust the connector details that were set earlier for relationships.
+
+**Characteristics of a Logical data model**
+
+* Describes data needs for a single project but could integrate with other logical data models based on the scope of the project.
+* Designed and developed independently from the DBMS.
+* Data attributes will have datatypes with exact precisions and length.
+* Normalization processes to the model is applied typically till 3NF.
+
+**<u>Physical Data Model</u>**
+
+A Physical Data Model describes the database specific implementation of the data model. It offers an abstraction of the database and helps generate schema. This is because of the richness of meta-data offered by a Physical Data Model.
+
+This type of Data model also helps to visualize database structure. It helps to model database columns keys, constraints, indexes, triggers, and other RDBMS features.
+
+**Characteristics of a physical data model:**
+
+* The physical data model describes data need for a single project or application though it maybe integrated with other physical data models based on project scope.
+* Data Model contains relationships between tables that which addresses cardinality and nullability of the relationships.
+* Developed for a specific version of a DBMS, location, data storage or technology to be used in the project.
+* Columns should have exact datatypes, lengths assigned and default values.
+* Primary and Foreign keys, views, indexes, access profiles, and authorizations, etc. are defined.
+
+
 **Sources**
 
 * https://en.wikipedia.org/wiki/Star_schema
 * https://www.computerworld.com/article/2475840/8-considerations-when-selecting-big-data-technology.html
-
+* https://www.guru99.com/data-modelling-conceptual-logical.html
