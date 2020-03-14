@@ -154,6 +154,11 @@ This type of Data model also helps to visualize database structure. It helps to 
 * Columns should have exact datatypes, lengths assigned and default values.
 * Primary and Foreign keys, views, indexes, access profiles, and authorizations, etc. are defined.
 
+## 5- Describe the analytics pipelines you manage and the components?
+
+Once we model the data, we expose it using Hive and Impala tables. On top of them the BI team create Dashboards and Reports using Microstrategy
+
+
 
 **Sources**
 
