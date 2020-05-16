@@ -39,9 +39,9 @@ product_price string,
 quantity string,
 order_date string,
 src_update_ts string
-);
+)ROW FORMAT SERDE 'org.apache.hive.hcatalog.data.JsonSerDe' LOCATION '/user/dks/datalake/orders_stg'; 
 
-ROW FORMAT SERDE 'org.apache.hive.hcatalog.data.JsonSerDe' LOCATION '/user/dks/datalake/orders_stg'; //source data location
+-- source data location
 ```
 
 ### Step 2: Create final table
@@ -110,7 +110,7 @@ This can be achieved using two ways. Lets go through each one. In the first appr
 Here is the query for this method:
 
 ```sql
-//Use the same hive configuration used for Complete load
+-- Use the same hive configuration used for Complete load
 
 with new_data as(select * from orders_stg)
 
@@ -124,7 +124,7 @@ Union all
 Second approach is simply add the new data to existing partition.
 
 ```sql
-//Use the same hive configuration used for Complete load
+-- Use the same hive configuration used for Complete load
 with new_data as(select * from orders_stg)
 
 insert into table orders partition(order_date)
@@ -203,6 +203,7 @@ create table temp_orders as
 select * from recon_orders  
 
 --this view is created in step1
+```
 
 * *Step3* => Purge
 
