@@ -42,3 +42,9 @@ src_update_ts string
 )
 ROW FORMAT SERDE 'org.apache.hive.hcatalog.data.JsonSerDe'LOCATION '/user/dks/datalake/orders_stg'; //source data location
 ```
+
+# Alter Table
+Primary Key
+```sql
+ALTER TABLE tbl_kunde ADD PRIMARY KEY (id_kunde);
+```
