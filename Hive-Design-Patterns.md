@@ -48,4 +48,5 @@ ROW FORMAT SERDE 'org.apache.hive.hcatalog.data.JsonSerDe'LOCATION '/user/dks/da
 Primary Key
 ```sql
 ALTER TABLE tbl_kunde ADD PRIMARY KEY (id_kunde);
+CREATE TABLE msg:
 ```
