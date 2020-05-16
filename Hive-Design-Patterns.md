@@ -28,7 +28,7 @@ First step in creating data pipelines is preparing and ingesting data to stage t
 
 In the following examples, the stage table for ```order``` data is defined in "/user/dks/datalake/orders_st", is HDFS landing location where incremental data is stored.
 
-~~~~sql
+```sql
 CREATE EXTERNAL TABLE IF NOT EXISTS orders_stg (
 id string,
 customer_id string,
@@ -41,4 +41,4 @@ order_date string,
 src_update_ts string
 )
 ROW FORMAT SERDE 'org.apache.hive.hcatalog.data.JsonSerDe'LOCATION '/user/dks/datalake/orders_stg'; //source data location
-~~~~
+```
