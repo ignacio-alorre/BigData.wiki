@@ -48,5 +48,16 @@ ROW FORMAT SERDE 'org.apache.hive.hcatalog.data.JsonSerDe'LOCATION '/user/dks/da
 Primary Key
 ```sql
 ALTER TABLE tbl_kunde ADD PRIMARY KEY (id_kunde);
-CREATE TABLE msg:
+CREATE TABLE msg;
+CREATE EXTERNAL TABLE IF NOT EXISTS orders_stg (
+id string,
+customer_id string,
+customer_name string,
+product_id string,
+product_name string,
+product_price string,
+quantity string,
+order_date string,
+src_update_ts string
+);
 ```
