@@ -215,4 +215,3 @@ ALTER TABLE recon_orders RENAME TO orders;
 **Sources**
 
 * https://medium.com/datakaresolutions/hive-design-patterns-783d6104d852
-```
