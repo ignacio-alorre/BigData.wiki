@@ -6,7 +6,13 @@ Most of the information involved in CRM is structured data such as contact infor
 
 With the Big Data it is also possible to process, store and analyse massive amounts of unstructured data not supplied by the customer and use this to gain additional insights.
 
-Reasons why CRM implementation failed:
+Big data CRM requires powerful data integration capabilities as well as data quality and cleaning that needs to be addressed before any value can be extracted from analysis.
+
+Big data can provide businesses with metrics on sales, marketing and other areas to gauge performance and quality. It can also help make better forecasting decisions by allowing for real-time decision-making as well as giving information on product inventories, customer segmentation and assist in the development of products and services.
+
+When referring to customer data, big data refers to large amounts of either transactional data or analytical data. It can also be structured, or easily quantified in charts, graphs or other standard record-keeping applications, or unstructured and contain things like audio, video or other images.
+
+**Reasons why CRM implementation failed**:
 
 * Having a CRM system in place is only part of the deal. Your employees should also actively use and update the system, with high-quality data.
 
