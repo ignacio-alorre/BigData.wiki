@@ -73,3 +73,4 @@ If you manually perform your data profiling, you’ll need an expert to run nume
 **Sources**
 
 * https://dzone.com/articles/what-is-data-profiling
+* http://ds.datasourceconsulting.com/blog/data-profiling/
