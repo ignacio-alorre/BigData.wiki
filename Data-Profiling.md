@@ -14,6 +14,24 @@ Data profiling allows you to answer the following questions about your data:
 
 Answering these questions helps you ensure that you are maintaining quality data, which — companies are increasingly realizing — is the cornerstone of a thriving business. 
 
+### What Types Of Analysis Are Performed?
+
+**<u>Completeness Analysis</u>**<br>
+* How often is a given attribute populated, versus blank or null?
+
+**<u>Uniqueness Analysis</u>**<br>
+* How many unique (distinct) values are found for a given attribute across all records? Are there duplicates? Should there be?
+
+**<u>Values Distribution Analysis</u>**<br>
+* What is the distribution of records across different values for a given attribute?
+
+**<u>Range Analysis</u>**<br>
+* What are the minimum, maximum, average and median values found for a given attribute?
+
+**<u>Pattern Analysis</u>**<br>
+* What formats were found for a given attribute, and what is the distribution of records across these formats?
+
+
 ### How Do You Profile Data?
 
 Data profiling can be performed in different ways, but there are roughly three base methods used to analyze the data.
@@ -25,6 +43,26 @@ Data profiling can be performed in different ways, but there are roughly three b
 * **Cross-table profiling** looks across tables to identify potential foreign keys. It also attempts to determine the similarities and differences in syntax and data types between tables to determine which data might be redundant and which could be mapped together.
 
 Rule validation is sometimes considered the final step in data profiling. This is a proactive step of adding rules that check for the correctness and integrity of the data that is entered into the system.
+
+### Some Real-World Scenarios
+
+* Data Warehousing / Business Intelligence (DW/BI) projects
+  * These projects involve gathering data from disparate systems for the purpose of reporting and analysis. Data profiling 
+  can help ensure project success by:
+    * Identifying data quality issues that must be corrected in the source system
+    * Identifying issues that can be corrected in ETL processing
+    * Discovering unanticipated business rules
+    * Even potentially providing a “no-go” decision on the project as a whole
+
+* Data conversion / Migration projects
+  * These involve moving data from a legacy system to a new system. Data profiling can help reduce project risk by:
+    * Identifying data quality issues that must be handled in the code that moves data from the legacy system to the new system
+    * Identifying data issues that may require a change to the target (new) system
+
+* Source System Data Quality Initiative
+  * These projects endeavor to assess and improve the data quality of a given source system, seeking to fix existing issues as well as avoid those issues in the future. Data profiling can help maximize project ROI by:
+    * Highlighting the areas within the system suffering from the most serious and/or numerous data quality issues
+    * Identifying issues that may be the result of bad user input or errant system interfaces
 
 ### Data Profiling Challenges
 
